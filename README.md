@@ -1,22 +1,34 @@
 # Hi, I'm Kevin Guo
 
-Software engineer with a full-stack background, exploring DevOps and AI infrastructure.
-Interested in automation, developer productivity, and reliable software.
+Software engineer focused on systems software and infrastructure.<br>
+In open source I work mostly in Rust, contributing to upstream projects and building tools of my own.<br>
+Day to day I work on client applications and systems R&D involving deep learning and reinforcement learning.
 
-## Blog
+[Blog](https://kevinguo.ink) · [Open Source](#open-source) · [Projects](#projects) · [Dashboard](#dashboard)
 
-[kevinguo.ink](https://kevinguo.ink) — I write about software engineering and share what I'm learning.
+## Open Source
+
+<a href="https://github.com/search?q=author%3AKevinGuo1007+is%3Apr+is%3Amerged+-user%3AKevinGuo1007&amp;type=pullrequests">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/upstream-dark.svg">
+    <img src="./profile/upstream-light.svg" alt="Kevin Guo's merged pull requests in upstream open source repositories" width="784">
+  </picture>
+</a>
+
+## Projects
+
+**[ruask](https://github.com/KevinGuo1007/ruask)** — Rust CLI that answers command-line questions without leaving the terminal: instant tldr pages, reference-backed LLM answers, and piped output explained in place. [Website](https://ruask.vercel.app)
 
 ## Tech Stack
 
 <a href="https://github.com/tandpfun/skill-icons">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Cpython%2Cfastapi%2Cjs%2Cts%2Cnuxt%2Ctailwind%2Cdocker&amp;theme=dark&amp;perline=8">
-    <img src="https://skillicons.dev/icons?i=rust%2Cpython%2Cfastapi%2Cjs%2Cts%2Cnuxt%2Ctailwind%2Cdocker&amp;theme=light&amp;perline=8" alt="Rust, Python, FastAPI, JavaScript, TypeScript, Nuxt, Tailwind CSS, Docker" width="416" height="48">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Cpython%2Cts%2Clinux%2Cdocker%2Cswift%2Capple%2Creact%2Cnuxt&amp;theme=dark&amp;perline=9">
+    <img src="https://skillicons.dev/icons?i=rust%2Cpython%2Cts%2Clinux%2Cdocker%2Cswift%2Capple%2Creact%2Cnuxt&amp;theme=light&amp;perline=9" alt="Rust, Python, TypeScript, Linux, Docker, Swift, iOS, React, Nuxt" width="498" height="48">
   </picture>
 </a>
 
-## GitHub Stats
+## Dashboard
 
 <p>
   <picture>

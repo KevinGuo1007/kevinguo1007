@@ -7,6 +7,7 @@ on:
       - README.md
       - .github/workflows/update-stats.yml
       - .github/scripts/generate-stats.mjs
+      - .github/scripts/generate-upstream.mjs
   workflow_dispatch:
   schedule:
     - cron: "17 3 * * *" # Daily at 11:17 Asia/Shanghai (03:17 UTC).
@@ -60,6 +61,11 @@ jobs:
           # Checkout and git push still use the repository's GITHUB_TOKEN.
           PAT_1: ${{ secrets.PROFILE_STATS_TOKEN }}
         run: node .github/scripts/generate-stats.mjs
+
+      - name: Generate upstream contributions cards
+        env:
+          PAT_1: ${{ secrets.PROFILE_STATS_TOKEN }}
+        run: node .github/scripts/generate-upstream.mjs
 
       - name: Commit changed cards
         run: |
