@@ -4,6 +4,8 @@ Software engineer focused on systems software and infrastructure.<br>
 In open source I work mostly in Rust, contributing to upstream projects and building tools of my own.<br>
 Day to day I work on client applications and systems R&D involving deep learning and reinforcement learning.
 
+Open to new-grad roles in systems and infrastructure, starting mid-2027.
+
 [Blog](https://kevinguo.ink) · [Open Source](#open-source) · [Projects](#projects) · [Dashboard](#dashboard)
 
 ## Open Source
